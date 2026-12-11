@@ -38,9 +38,9 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_below="@id/tvFecha"
-        android:layout_toEndOf="@id/imgNoticia"
         android:layout_marginStart="12dp"
-        android:text="Por: Nombre Apellido"
+        android:layout_toEndOf="@id/imgNoticia"
+        android:text="Por: Juan Cueva"
         android:textStyle="italic" />
 
     <!-- Tarea 2: alineado al borde inferior de la imagen (alignBottom) y al final del padre -->
