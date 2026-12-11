@@ -1,0 +1,5 @@
+<resources>
+    <!-- Ejercicio 3: márgenes reducidos en horizontal (landscape) -->
+    <dimen name="ej3_margen_titulo">8dp</dimen>
+    <dimen name="ej3_margen_campos">12dp</dimen>
+</resources>

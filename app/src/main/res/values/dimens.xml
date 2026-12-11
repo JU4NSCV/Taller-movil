@@ -1,0 +1,5 @@
+<resources>
+    <!-- Ejercicio 3: márgenes en vertical (portrait) -->
+    <dimen name="ej3_margen_titulo">64dp</dimen>
+    <dimen name="ej3_margen_campos">32dp</dimen>
+</resources>

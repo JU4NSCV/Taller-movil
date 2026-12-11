@@ -14,7 +14,9 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -53,8 +55,9 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
     Column(
         modifier = modifier
             .fillMaxSize()
+            .verticalScroll(rememberScrollState())
             .padding(24.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically),
+        verticalArrangement = Arrangement.spacedBy(16.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Text(
@@ -90,6 +93,42 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
             modifier = Modifier.fillMaxWidth()
         ) {
             Text(text = "button 3")
+        }
+
+        // Botonera del taller de layouts: una ventana por ejercicio
+        Button(
+            onClick = { context.startActivity(Intent(context, Ejercicio1Activity::class.java)) },
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text(text = "Ejercicio 1 · LinearLayout")
+        }
+
+        Button(
+            onClick = { context.startActivity(Intent(context, Ejercicio2Activity::class.java)) },
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text(text = "Ejercicio 2 · RelativeLayout")
+        }
+
+        Button(
+            onClick = { context.startActivity(Intent(context, Ejercicio3Activity::class.java)) },
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text(text = "Ejercicio 3 · ConstraintLayout")
+        }
+
+        Button(
+            onClick = { context.startActivity(Intent(context, Ejercicio4Activity::class.java)) },
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text(text = "Ejercicio 4 · FrameLayout")
+        }
+
+        Button(
+            onClick = { context.startActivity(Intent(context, Ejercicio5Activity::class.java)) },
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text(text = "Ejercicio 5 · GridLayout")
         }
     }
 }

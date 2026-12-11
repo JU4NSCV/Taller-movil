@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ejercicio 1: LinearLayout - Tarjeta de perfil -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@mipmap/ic_launcher_round"
+        android:contentDescription="Foto de perfil" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Nombre Apellido"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Estudiante de Computación · UTPL"
+        android:textSize="14sp" />
+
+    <!-- Fila de botones: ancho 0dp + layout_weight reparte el espacio -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal">
+
+        <!-- Tarea 1: Seguir (peso 1) -->
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Seguir" />
+
+        <!-- Tarea 2: peso 2 -> este botón ocupa el doble que los de peso 1 -->
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:layout_marginStart="8dp"
+            android:text="Mensaje" />
+
+        <!-- Tarea 3: Compartir, mismo peso que Seguir -->
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Compartir" />
+    </LinearLayout>
+
+    <!-- Tarea 4: biografía limitada a 3 líneas -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:ellipsize="end"
+        android:maxLines="3"
+        android:text="Estudiante de la carrera de Computación en la Universidad Técnica Particular de Loja. Me interesa el desarrollo de aplicaciones móviles, el diseño de interfaces y la construcción de software de calidad. En mi tiempo libre aprendo nuevas tecnologías y trabajo en proyectos en equipo."
+        android:textSize="14sp" />
+</LinearLayout>
