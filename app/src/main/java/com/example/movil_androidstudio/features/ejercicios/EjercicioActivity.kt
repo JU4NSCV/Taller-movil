@@ -1,4 +1,4 @@
-package com.example.movil_androidstudio
+package com.example.movil_androidstudio.features.ejercicios
 
 import android.os.Bundle
 import android.view.View
@@ -7,6 +7,7 @@ import androidx.annotation.LayoutRes
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.movil_androidstudio.R
 
 /**
  * Activity base de los ejercicios del taller: infla el layout indicado y

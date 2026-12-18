@@ -2,5 +2,8 @@
 <resources>
 
     <style name="Theme.Movil_AndroidStudio" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.Movil_AndroidStudio.Splash" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_drawable</item>
+    </style>
     <style name="Theme.Movil_AndroidStudio.Home2" parent="Theme.Material3.DayNight.NoActionBar" />
 </resources>

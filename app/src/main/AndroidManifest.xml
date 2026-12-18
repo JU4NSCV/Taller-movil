@@ -1,21 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@mipmap/ic_launcher_foreground_taller"
         android:label="@string/app_name"
-        android:roundIcon="@mipmap/ic_launcher_round"
+        android:roundIcon="@mipmap/ic_launcher_foreground_taller"
         android:supportsRtl="true"
         android:theme="@style/Theme.Movil_AndroidStudio">
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:label="@string/app_name"
-            android:theme="@style/Theme.Movil_AndroidStudio"
+            android:theme="@style/Theme.Movil_AndroidStudio.Splash"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -24,35 +25,53 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".HOME2"
+            android:name=".features.home.HOME2"
             android:exported="false"
             android:theme="@style/Theme.Movil_AndroidStudio.Home2"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".features.gps.InfoGPS"
+            android:exported="false"
+            android:label="GPS"
+            android:theme="@style/Theme.Movil_AndroidStudio.Home2" />
+
+        <!-- Medidores de agua (SQLite) -->
+        <activity
+            android:name=".features.medidores.RegistrarMedidorActivity"
+            android:exported="false"
+            android:label="Registrar medidor"
+            android:theme="@style/Theme.Movil_AndroidStudio.Home2"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".features.medidores.DetalleMedidoresActivity"
+            android:exported="false"
+            android:label="Detalle de medidores"
+            android:theme="@style/Theme.Movil_AndroidStudio.Home2" />
 
         <!-- Ejercicios del taller de layouts -->
         <activity
-            android:name=".Ejercicio1Activity"
+            android:name=".features.ejercicios.Ejercicio1Activity"
             android:exported="false"
             android:label="Ej. 1 - LinearLayout"
             android:theme="@style/Theme.Movil_AndroidStudio.Home2" />
         <activity
-            android:name=".Ejercicio2Activity"
+            android:name=".features.ejercicios.Ejercicio2Activity"
             android:exported="false"
             android:label="Ej. 2 - RelativeLayout"
             android:theme="@style/Theme.Movil_AndroidStudio.Home2" />
         <activity
-            android:name=".Ejercicio3Activity"
+            android:name=".features.ejercicios.Ejercicio3Activity"
             android:exported="false"
             android:label="Ej. 3 - ConstraintLayout"
             android:theme="@style/Theme.Movil_AndroidStudio.Home2"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".Ejercicio4Activity"
+            android:name=".features.ejercicios.Ejercicio4Activity"
             android:exported="false"
             android:label="Ej. 4 - FrameLayout"
             android:theme="@style/Theme.Movil_AndroidStudio.Home2" />
         <activity
-            android:name=".Ejercicio5Activity"
+            android:name=".features.ejercicios.Ejercicio5Activity"
             android:exported="false"
             android:label="Ej. 5 - GridLayout"
             android:theme="@style/Theme.Movil_AndroidStudio.Home2" />
